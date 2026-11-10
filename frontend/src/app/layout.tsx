@@ -9,8 +9,12 @@ import { Providers } from "@/components/providers";
 import { BootstrapClient } from "@/components/bootstrap-client";
 
 export const metadata: Metadata = {
-  title: "EventDiscovery Pakistan 🇵🇰 — Discover Local Community Events & Summits",
-  description: "Discover, explore and RSVP for vibrant local community events, concerts, tech summits, sports and art exhibitions across Pakistan."
+  title: "EventDiscovery - Explore, RSVP, Celebrate",
+  //  EventDiscovery Pakistan 🇵🇰 — Discover Local Community Events & Summits
+  description: "Discover, explore and RSVP for vibrant local community events, concerts, tech summits, sports and art exhibitions across Pakistan.",
+  icons: {
+    icon: "/logo.png",
+  },
 };
 
 export const viewport: Viewport = {
